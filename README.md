@@ -33,6 +33,10 @@ I currently work as a software developer, building systems for the **industrial 
 
 </br>
 
+<p align="center">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3cyNGJidndzeHVjcTU2anJ0c3E3cmdvcTNmOGh2MDZ2NGFhYm5xciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT5LMsh4J8wYzf2TaU/giphy.gif" width="400" alt="gif">
+</p>
+
 
 ```js
 
